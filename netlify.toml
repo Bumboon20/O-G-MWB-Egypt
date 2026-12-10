@@ -1,0 +1,6 @@
+# Static site: the page lives in the extensionless file "Text" at the repo root.
+# The build copies it to dist/index.html so it is served as the home page
+# with a proper text/html content type.
+[build]
+  command = "mkdir -p dist && cp Text dist/index.html"
+  publish = "dist"
